@@ -1,0 +1,35 @@
+.day {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  background-color: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.day.not-available {
+  background-color: #f0f0f0;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.day.today {
+  background-color: #4285f4;
+  color: white;
+  font-weight: bold;
+}
+
+.day.available {
+  background-color: #333;
+  color: white;
+}
+
+.day:hover {
+  background-color: #acbdc6;
+  transform: scale(1.05);
+}
